@@ -38,3 +38,4 @@
   - [ ] default of CH-FR
   - [ ] also have US / CH-DE / FR
 - [ ] web browser (firefox or derivative)
+- [ ] acpi (for laptop battery, we had problems last year with discharging computers)
